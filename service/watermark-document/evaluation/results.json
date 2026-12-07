@@ -1,0 +1,135 @@
+{
+  "public": {
+    "seconds": 1.83,
+    "bytes": 3663002,
+    "status": "검증팀 · 배포번호 909E7D8A97FDDAAD · 6쪽 · 문자 재매핑 6쪽 · 이미지 전용 0쪽",
+    "pages": [
+      {
+        "page": 1,
+        "private_codes": 749,
+        "mean_rgb_error_0_255": 5.169,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 2,
+        "private_codes": 1207,
+        "mean_rgb_error_0_255": 6.642,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 3,
+        "private_codes": 1216,
+        "mean_rgb_error_0_255": 7.31,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 4,
+        "private_codes": 1123,
+        "mean_rgb_error_0_255": 6.69,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 5,
+        "private_codes": 1231,
+        "mean_rgb_error_0_255": 7.885,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 6,
+        "private_codes": 767,
+        "mean_rgb_error_0_255": 4.327,
+        "black_regions_checked": 0
+      }
+    ]
+  },
+  "table": {
+    "seconds": 0.31,
+    "bytes": 268982,
+    "status": "검증팀 · 배포번호 47590EB4FD5B1016 · 4쪽 · 문자 재매핑 4쪽 · 이미지 전용 0쪽",
+    "pages": [
+      {
+        "page": 1,
+        "private_codes": 42,
+        "mean_rgb_error_0_255": 2.372,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 2,
+        "private_codes": 42,
+        "mean_rgb_error_0_255": 2.29,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 3,
+        "private_codes": 42,
+        "mean_rgb_error_0_255": 2.437,
+        "black_regions_checked": 0
+      },
+      {
+        "page": 4,
+        "private_codes": 42,
+        "mean_rgb_error_0_255": 2.396,
+        "black_regions_checked": 0
+      }
+    ]
+  },
+  "masked": {
+    "seconds": 0.58,
+    "bytes": 258953,
+    "status": "검증팀 · 배포번호 305104485CF435C6 · 4쪽 · 문자 재매핑 4쪽 · 이미지 전용 0쪽 · 가림 8곳",
+    "pages": [
+      {
+        "page": 1,
+        "private_codes": 32,
+        "mean_rgb_error_0_255": 9.046,
+        "black_regions_checked": 2
+      },
+      {
+        "page": 2,
+        "private_codes": 32,
+        "mean_rgb_error_0_255": 8.994,
+        "black_regions_checked": 2
+      },
+      {
+        "page": 3,
+        "private_codes": 32,
+        "mean_rgb_error_0_255": 8.961,
+        "black_regions_checked": 2
+      },
+      {
+        "page": 4,
+        "private_codes": 32,
+        "mean_rgb_error_0_255": 9.066,
+        "black_regions_checked": 2
+      }
+    ]
+  },
+  "mixed": {
+    "seconds": 0.62,
+    "bytes": 220291,
+    "status": "검증팀 · 배포번호 077B7B0C57723795 · 3쪽 · 문자 재매핑 2쪽 · 이미지 전용 1쪽 · 가림 6곳",
+    "pages": [
+      {
+        "page": 1,
+        "private_codes": 32,
+        "mean_rgb_error_0_255": 9.046,
+        "black_regions_checked": 2
+      },
+      {
+        "page": 2,
+        "private_codes": 0,
+        "mean_rgb_error_0_255": 9.704,
+        "black_regions_checked": 2
+      },
+      {
+        "page": 3,
+        "private_codes": 6,
+        "mean_rgb_error_0_255": 8.281,
+        "black_regions_checked": 2
+      }
+    ]
+  },
+  "absent": {
+    "status": "발급 실패. 찾지 못한 문구가 있습니다. 원본의 띄어쓰기와 스캔 여부를 확인하세요."
+  }
+}
